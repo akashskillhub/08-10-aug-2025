@@ -1,0 +1,1 @@
+const skills = "react,node,typescript"

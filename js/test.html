@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // const arr = [1, 2, 3]
+        const arr = [
+            { name: "ross", age: 20 }, // XYZ
+            { name: "kate", age: 22 }, // PQR
+        ] // ABC
+        // const x = [...arr] // CDF // shalow copy [XYZ,PQR]
+        const x = JSON.parse(JSON.stringify(arr)) // CDF deep copy [WWW,QQQ]
+        // const x = arr
+        // x.push({ name: "ethan", age: 25 })
+        x[0].name = "ETHAN"
+        console.log(x)
+        console.log(arr)
+
+    </script>
+</body>
+
+</html>
